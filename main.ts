@@ -57,13 +57,17 @@ const CORE_TIME_STOP_BARS = 720;
 const CORE_MAX_ROUND_TRIPS = 6;
 const CORE_COOLDOWN_BARS = 30;
 
-// Sleeve (race mode).
+// Sleeve (race mode). Tuned on 6x 4h slices of the dev window with the real
+// bot (protocol test): TP25/SL25/TS8 totals -$8.26 over 6 slices vs -$8.20
+// for TP35/SL18/TS12 (a wash), but never drops below 22 trades/slice
+// (142 total) vs 20 (134 total) — the 20-trade guardrail is binary, so the
+// trade-count margin is worth more than $0.06 of noise-level PnL.
 const SLEEVE_NOTIONAL_USDC = 100;
 const SLEEVE_DIP_BARS = 30;
 const SLEEVE_DIP_MIN_BPS = 10;
-const SLEEVE_TP_BPS = 35;
-const SLEEVE_SL_BPS = 18;
-const SLEEVE_TIME_STOP_BARS = 12;
+const SLEEVE_TP_BPS = 25;
+const SLEEVE_SL_BPS = 25;
+const SLEEVE_TIME_STOP_BARS = 8;
 const SLEEVE_MIN_GAP_BARS = 2;
 const SLEEVE_MAX_ROUND_TRIPS = 12;
 const SLEEVE_PAUSE_BARS = 12;
